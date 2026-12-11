@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+*.pem
+*.key
+~$*
+data/*
+!data/README.md
+results/*
+!results/README.md
+*.pt
+*.pth
+*.zip

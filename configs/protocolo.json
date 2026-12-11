@@ -1,0 +1,50 @@
+{
+  "dataset": "DATASET_PARCELA_1_556",
+  "classes": [
+    "maiz",
+    "maleza"
+  ],
+  "splits": {
+    "train": {
+      "images": 392,
+      "maiz": 748,
+      "maleza": 5466
+    },
+    "val": {
+      "images": 93,
+      "maiz": 196,
+      "maleza": 1414
+    },
+    "test": {
+      "images": 71,
+      "maiz": 145,
+      "maleza": 877
+    }
+  },
+  "models": [
+    "YOLO11n",
+    "RT-DETR-R18",
+    "Faster R-CNN MobileNetV3-Large-FPN"
+  ],
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "acceptance": {
+    "min_map_50_95": 0.6,
+    "max_latency_p95_ms": 100,
+    "max_weights_bytes": 100000000
+  },
+  "latency": {
+    "precision": "FP32",
+    "batch": 1,
+    "input_px": [
+      640,
+      640
+    ],
+    "gpu": "NVIDIA Tesla T4",
+    "warmup": 50,
+    "measurements": 500
+  }
+}
