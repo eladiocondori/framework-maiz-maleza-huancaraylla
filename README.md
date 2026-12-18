@@ -19,6 +19,14 @@ Fotografías de la parcela estudiada en Huancaraylla, tomadas del conjunto de en
 |---|---|---|
 | ![Plántula de maíz en suelo pedregoso](docs/imagenes/maiz-en-campo.jpg) | ![Maleza de hoja ancha vista desde arriba](docs/imagenes/maleza-en-campo.jpg) | ![Plantas de maíz y maleza en el suelo de la parcela](docs/imagenes/maiz-y-maleza.jpg) |
 
+### Ejemplos con anotaciones
+
+Las cajas azules identifican **maíz** y las naranjas, **maleza**. Las etiquetas provienen de las anotaciones del conjunto de entrenamiento revisadas en CVAT.
+
+| 3 cajas de maíz y 2 de maleza | 2 cajas de maíz y 3 de maleza | 2 cajas de maíz y 5 de maleza |
+|---|---|---|
+| ![Maíz y maleza etiquetados en IMG-0009](docs/imagenes/img-0009-etiquetada.jpg) | ![Maíz y maleza etiquetados en IMG-0028](docs/imagenes/img-0028-etiquetada.jpg) | ![Maíz y maleza etiquetados en IMG-0087](docs/imagenes/img-0087-etiquetada.jpg) |
+
 - [Tesis de avance, copia pública](docs/Tesis_Framework_Huancaraylla_Copia_Publica.docx)
 - [Paper experimental definitivo](docs/Paper_Framework_Huancaraylla_Definitivo.docx)
 - [Laboratorios revisados](docs/laboratorios) y [resúmenes de lecturas](docs/lecturas)
